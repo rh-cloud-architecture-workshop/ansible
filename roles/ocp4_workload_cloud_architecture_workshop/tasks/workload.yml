@@ -1,13 +1,13 @@
 ---
 
-- name: Install AMQ Streams operator
-  ansible.builtin.include_tasks: amq_streams_operator.yml
+- name: Install OpenShift Gitops
+  ansible.builtin.include_tasks: openshift_gitops.yml
 
 - name: Install OpenShift Pipelines operator
   ansible.builtin.include_tasks: openshift_pipelines_operator.yml
 
-- name: Install OpenShift Gitops
-  ansible.builtin.include_tasks: openshift_gitops.yml
+- name: Install AMQ Streams operator
+  ansible.builtin.include_tasks: amq_streams_operator.yml
 
 - name: Install CamelK Operator
   ansible.builtin.include_tasks: camelk_operator.yml
@@ -38,6 +38,9 @@
 
 - name: Install OpenShift Serverless
   ansible.builtin.include_tasks: serverless.yml
+
+- name: Install Skupper
+  ansible.builtin.include_tasks: skupper.yml
 
 - name: Install 3scale with Gitops
   ansible.builtin.include_tasks: threescale-gitops.yml
