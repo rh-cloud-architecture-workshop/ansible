@@ -59,7 +59,7 @@
     definition:
       spec:
         plugins: "{{ combined_plugins }}"
-  retries: 10
+      retries: 10
   delay: 30
   ignore_errors: true
   register: console_update_result
